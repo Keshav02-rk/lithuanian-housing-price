@@ -1,0 +1,53 @@
+,price
+area,0.6045723382953062
+number_of_rooms,0.45555852680742337
+heating_system__Central,-0.333082182935482
+build_year,0.27512464948135057
+additional_premises__Terrace,0.2734445320083499
+heating_system__Central thermostat,0.2688871733151225
+security__Alarm system,0.24606520993404374
+security__Video surveillance,0.21852473409082965
+building_type_Block house,-0.2082412881639374
+security__Guard,0.19441056415201485
+additional_premises__Cellar,-0.1805812790115566
+building_type_Brick,0.17084087158955605
+additional_premises__Parking space,0.16169237728682162
+heating_system__Geothermal,0.1489970672668664
+heating_system__Solid fuel,-0.14335755294639643
+heating_system__Gas,0.1427638106084837
+additional_premises__Closet,0.12867938805508353
+additional_premises__Sauna,0.10776659680808993
+equipment_Other,-0.10103831199789041
+security__Code door lock,0.09830276394276453
+security__Not specified,-0.09815370030342747
+equipment_Partially equipped,0.09735424609621525
+building_type_Monolithic,0.09415598809381477
+security__Steel doors,0.08568436323019442
+additional_premises__Not specified,-0.08361241620712555
+building_type_Wooden house,-0.06878538410132078
+equipment_Not equipped,-0.06595392425690791
+heating_system__solid fuel,-0.05540294137874013
+floor,0.051516214749485645
+building_type_Log house,-0.05008840159030381
+heating_system__Aerothermal,0.047980771342118776
+heating_system__aerothermal,0.04649057150402287
+additional_premises__Balcony,0.03782949343756147
+heating_system__central thermostat,0.03661022005774306
+heating_system__gas,0.0309954052354431
+heating_system__sun energy,0.027959053058207704
+heating_system__Electric,0.027034878883870548
+additional_premises__Storeroom,0.025756775467185078
+equipment_Fully equipped,-0.0255591260218352
+no._of_floors,0.022500729740089154
+additional_premises__Attic,0.020076992341239133
+building_type_Other,0.01662181311787118
+heating_system__Other,-0.01616690434338338
+equipment_Under construction,-0.009908514413184546
+heating_system__liquid,-0.00907541913138683
+heating_system__Sun energy,-0.008446516990610454
+heating_system__geothermal,0.008335406878959076
+building_type_Panel,-0.006456235716627342
+heating_system__other,0.005771253571895032
+heating_system__electric,-0.00511921958173935
+building_type_Carcass house,0.003379449419272945
+heating_system__Liquid,0.0007605549921652605
