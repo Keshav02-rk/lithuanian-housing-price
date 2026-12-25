@@ -30,7 +30,7 @@ python -m pip install -r requirements.txt
 jupyter notebook notebooks/housing_analysis.ipynb
 ```
 
-The notebook expects to be opened from the `notebooks` directory context used by Jupyter, and writes generated files under `data/processed` and `reports`. The required folders are included in this repository.
+The notebook works when Jupyter is started from either the project root or the `notebooks` directory. It writes generated files under `data/processed` and `reports`; the required folders are included in this repository.
 
 ## Data use
 
